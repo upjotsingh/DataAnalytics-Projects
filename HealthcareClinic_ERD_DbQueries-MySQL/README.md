@@ -29,7 +29,7 @@ File: [`world_database_queries.sql`](world_database_queries.sql)
 Each query includes comments explaining its purpose, table, filtering
 logic, and why it meets the requirement.
 
-[View query outputs (PDF)](MySQL_Query_Outputs.pdf)
+[View query outputs (PDF)](outputs/MySQL_Query_Outputs.pdf)
 
 ## Tools
 MySQL, MySQL Workbench, ER modeling
