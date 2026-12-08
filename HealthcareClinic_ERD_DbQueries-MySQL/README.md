@@ -16,7 +16,7 @@ Entities: doctors, patients, appointments, medical services, equipment.
 ![ER Diagram](outputs/er_diagram.png)
 
 ## Part 2: MySQL Queries (World Database)
-File: [`sql/world_database_queries.sql`](world_database_queries.sql)
+File: [`world_database_queries.sql`](world_database_queries.sql)
 
 | # | Task | Technique |
 |---|------|-----------|
@@ -29,7 +29,7 @@ File: [`sql/world_database_queries.sql`](world_database_queries.sql)
 Each query includes comments explaining its purpose, table, filtering
 logic, and why it meets the requirement.
 
-![Query result](outputs/MySQL_Query_Outputs.pdf)
+![Query results](outputs/MySQL_Query_Outputs.pdf)
 
 ## Tools
 MySQL, MySQL Workbench, ER modeling
