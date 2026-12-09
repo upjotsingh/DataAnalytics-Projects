@@ -1,19 +1,18 @@
 # Data Analytics Projects
 
-A collection of my data analytics work, organized by project and tools used.
+A collection of my data analytics work, organized by category and tools used.
 Master of Data Analytics, University of Niagara Falls Canada.
 
-## Projects
+## SQL
 
-| Project                                 | Summary                                                                                                                      | Tools                               |
-| --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
-| [SQL/HealthcareClinic_ERD_DbQueries-MySQL]() | ER diagram for a healthcare clinic system, plus MySQL queries on the World database using SELECT, WHERE, AND, IN and BETWEEN | MySQL, MySQL Workbench, ER Modeling |
+| Project | Summary | Tools |
+|---------|---------|-------|
+| [HealthcareClinic_ERD_DbQueries-MySQL](SQL/HealthcareClinic_ERD_DbQueries-MySQL) | ER diagram for a healthcare clinic system, plus MySQL queries on the World database using SELECT, WHERE, AND, IN and BETWEEN | MySQL, MySQL Workbench, ER Modeling |
+| [Sakila_RentalAnalytics-MySQL](SQL/Sakila_RentalAnalytics-MySQL) | Advanced SQL on the Sakila database using window functions, subqueries, CTEs, DML and an analytical table | MySQL, MySQL Workbench |
 
 ## Folder Convention
-
-Each project lives in its own folder and contains its own README, code,
-and images.
+Projects are grouped by category (for example `SQL/`). Each project has its
+own folder with its own README, code, and outputs.
 
 ## Connect
-
-[LinkedIn profile link]
+[LinkedIn profile link](https://www.linkedin.com/in/upjotsingh28/)
