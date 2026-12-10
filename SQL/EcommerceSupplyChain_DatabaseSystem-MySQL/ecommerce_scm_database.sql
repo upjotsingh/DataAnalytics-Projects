@@ -1,6 +1,4 @@
 -- =============================================================================
--- CPSC500 SQL Databases -- Final Project
--- University of Niagara Falls Canada
 -- Intelligent Database Systems
 -- Domain: E-Commerce & Supply Chain Management
 -- =============================================================================
