@@ -9,6 +9,7 @@ Master of Data Analytics, University of Niagara Falls Canada.
 |---------|---------|-------|
 | [HealthcareClinic_ERD_DbQueries-MySQL](SQL/HealthcareClinic_ERD_DbQueries-MySQL) | ER diagram for a healthcare clinic system, plus MySQL queries on the World database using SELECT, WHERE, AND, IN and BETWEEN | MySQL, MySQL Workbench, ER Modeling |
 | [Sakila_RentalAnalytics-MySQL](SQL/Sakila_RentalAnalytics-MySQL) | Advanced SQL on the Sakila database using window functions, subqueries, CTEs, DML and an analytical table | MySQL, MySQL Workbench |
+| [EcommerceSupplyChain_DatabaseSystem-MySQL](SQL/EcommerceSupplyChain_DatabaseSystem-MySQL) | 13-table e-commerce database with JSON/XML fields, views, stored procedures, triggers and six analytical queries | MySQL, MySQL Workbench |
 
 ## Folder Convention
 Projects are grouped by category (for example `SQL/`). Each project has its
