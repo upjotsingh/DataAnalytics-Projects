@@ -20,6 +20,7 @@ own folder with its own README, code, and outputs.
 | Project | Summary | Tools |
 |---------|---------|-------|
 | [FitnessChallengeTracker_Toolkit-Python](Python/FitnessChallengeTracker_Toolkit-Python) | Modular package that validates, aggregates and reports fitness challenge logs | Python |
+| [RoadCollisionAnalysis_Pandas-Python](Python/RoadCollisionAnalysis_Pandas-Python) | Cleaning, merging and analysing UK road collision data with pandas and NumPy | Python, pandas, NumPy, Jupyter |
 
 
 ## Connect
