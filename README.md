@@ -21,6 +21,7 @@ own folder with its own README, code, and outputs.
 |---------|---------|-------|
 | [FitnessChallengeTracker_Toolkit-Python](Python/FitnessChallengeTracker_Toolkit-Python) | Modular package that validates, aggregates and reports fitness challenge logs | Python |
 | [RoadCollisionAnalysis_Pandas-Python](Python/RoadCollisionAnalysis_Pandas-Python) | Cleaning, merging and analysing UK road collision data with pandas and NumPy | Python, pandas, NumPy, Jupyter |
+| [CreditDefaultRisk_Classification-Python](Python/CreditDefaultRisk_Classification-Python) | Predicting loan default with Logistic Regression and Random Forest on 85,000 loan applications | Python, pandas, scikit-learn |
 
 
 ## Connect
